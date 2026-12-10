@@ -1,5 +1,5 @@
 {
-  "version": "1.89.0",
-  "url": "https://github.com/kquestjyouka-dotcom/sunanreport/releases/download/v1.89.0/SunanReport_1.89.0.zip",
-  "notes": "最初のタブに「やること一覧」を追加しました（月ごとに要るデータ・入力・PDF・印刷と、済んだかどうか）。薬品在庫は見るだけになりました（入出庫・月末締めは分析室PCの「水質在庫管理」で行います）。"
+  "version": "1.89.1",
+  "url": "https://github.com/kquestjyouka-dotcom/sunanreport/releases/download/v1.89.1/SunanReport_1.89.1.zip",
+  "notes": "やること一覧：保存先②のPDFは、一度保存したら移動しても済みのままにしました。2026年11月分までは完了として表示します。"
 }
