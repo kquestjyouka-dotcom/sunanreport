@@ -1,0 +1,5 @@
+{
+  "version": "1.88.2",
+  "url": "https://github.com/kquestjyouka-dotcom/sunanreport/releases/download/v1.88.2/SunanReport_1.88.2.zip",
+  "notes": "配布をGoogleドライブからGitHubに移しました（各PCは次に起動したとき自動で切り替わります）。操作中に「応答なし」になる不具合の修正（v1.88.1）を含みます。"
+}
