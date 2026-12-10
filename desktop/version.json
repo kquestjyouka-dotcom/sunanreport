@@ -1,5 +1,5 @@
 {
-  "version": "1.88.2",
-  "url": "https://github.com/kquestjyouka-dotcom/sunanreport/releases/download/v1.88.2/SunanReport_1.88.2.zip",
-  "notes": "配布をGoogleドライブからGitHubに移しました（各PCは次に起動したとき自動で切り替わります）。操作中に「応答なし」になる不具合の修正（v1.88.1）を含みます。"
+  "version": "1.89.0",
+  "url": "https://github.com/kquestjyouka-dotcom/sunanreport/releases/download/v1.89.0/SunanReport_1.89.0.zip",
+  "notes": "最初のタブに「やること一覧」を追加しました（月ごとに要るデータ・入力・PDF・印刷と、済んだかどうか）。薬品在庫は見るだけになりました（入出庫・月末締めは分析室PCの「水質在庫管理」で行います）。"
 }
