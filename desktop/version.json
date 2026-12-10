@@ -1,5 +1,5 @@
 {
-  "version": "1.89.1",
-  "url": "https://github.com/kquestjyouka-dotcom/sunanreport/releases/download/v1.89.1/SunanReport_1.89.1.zip",
-  "notes": "やること一覧：保存先②のPDFは、一度保存したら移動しても済みのままにしました。2026年11月分までは完了として表示します。"
+  "version": "1.90.0",
+  "url": "https://github.com/kquestjyouka-dotcom/sunanreport/releases/download/v1.90.0/SunanReport_1.90.0.zip",
+  "notes": "画面を整理しました。最初の「やること一覧」から各作業へ移れます（タブ：やること一覧・脱水ケーキ搬出・簡易専用水道・データチェック・月報・帳票を見る・薬品在庫・設定。対象月はいちばん上で全部の画面に共通）。月が終わってデータがそろったら、マスターへの作成依頼を自動で出します（急ぐときは［今すぐ依頼］）。"
 }
